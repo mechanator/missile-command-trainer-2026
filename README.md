@@ -26,11 +26,11 @@ A 2026 trainer release of Atari's classic **Missile Command (CXL4012)** for **At
 
 ## Building from Source
 Run the included batch scripts from Windows Command Prompt using **ATasm**:
-* **Atari 8-Bit Executable (`.com`):** `atasm -omissile.com missilec.asm`
-* **Raw Cartridge Binary (`.bin`):** `atasm -r -f0 -omissile.bin missilec.asm`
+* **Atari 8-Bit Executable (`.com`):** `make_com.bat`
+* **Raw ROM Cartridge Binary (`.bin`):** `make_bin.bat`
 
 ## Credits
-Original "Missile Command +" by Paul Lee 2004
+Original "Missile Command +" by Paul Lee 2004, Homebrew
 Fixed source code label and added unlimited missiles by mechanator aka dev_nullish aka argonator(Quakeworld)
 * Original Game: Atari, Inc. (1980 / 1981, Model CXL4012)
-* 2026 Trainer Hack & Assembly Modifications: `dev_nullish`
+* 2026 Trainer Hack & Homebrew Assembly Modifications: `dev_nullish`
