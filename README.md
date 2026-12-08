@@ -11,7 +11,7 @@ A 2026 trainer release of Atari's classic **Missile Command (CXL4012)** for **At
 ## Repository Contents
 * `src/` — 6502 assembly source code (`missilec.asm`)
 * `build/` — Pre-assembled `missile.bin` (and `missile.com` when built)
-* `scripts/` — Windows batch build scripts (`m.bat` for Atari 8-bit `.com`, `m5.bat` for raw `.bin`)
+* `scripts/` — Windows batch build scripts (`make_bin.bat` for Atari 8-bit `.com`, `make_com.bat` for raw `.bin` cartridge image)
 * `tools/` — ATasm 6502 cross-assembler (`atasm.exe`)
 * `art/` — Scanned Atari 400/800 instruction manual cover (Model CXL4012) and vintage Atari software catalog pages
 * `media/` — Era-authentic 1980s Atari TV commercials featuring *Missile Command* on the Atari 400 and Atari XEGS
