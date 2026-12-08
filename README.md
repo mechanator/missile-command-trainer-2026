@@ -7,22 +7,22 @@ A 2026 trainer release of Atari's classic **Missile Command (CXL4012)** for **At
 ## Trainer Features
 * **Unlimited Missiles:** Fire unlimited anti-ballistic missiles (ABMs) as long as at least **1 of your 3 missile bases** remains intact.
 * **Dual-Platform Support:** Builds both an Atari 8-bit executable (`missile.com`) and a raw Atari 5200 / cartridge binary (`missile.bin`).
-* Modify build switch in the source code then make a .bin compiled for a 16K ROM image.
+* Modify build switch in the source code then make a .bin compiled for a 16K ROM image for the Atari 5200.
 ## Repository Contents
 * `src/` — 6502 assembly source code (`missilec.asm`)
 * `build/` — Pre-assembled `missile.bin` (and `missile.com` when built)
 * `scripts/` — Windows batch build scripts (`make_bin.bat` for Atari 8-bit `.com`, `make_com.bat` for raw `.bin` cartridge image)
-* `tools/` — ATasm 6502 cross-assembler (`atasm.exe`)
+* `tools/` — ATasm 6502 cross-assembler (`atasm.exe`) for Microsoft Windows.
 * `art/` — Scanned Atari 400/800 instruction manual cover (Model CXL4012) and vintage Atari software catalog pages
 * `media/` — Era-authentic 1980s Atari TV commercials featuring *Missile Command* on the Atari 400 and Atari XEGS
 
 ## Running in Altirra64
 1. **Atari 8-Bit Mode:**
    * Set **System → Configure System → Hardware** to **Atari 800 / 800XL / 130XE**.
-   * Use **File → Boot Image...** and select `build/missile.com` (or attach `build/missile.bin` as a standard 8K cartridge).
+   * Use **File → Boot Image...** and select `build/missile.com` (or attach `build/missile.bin` as a standard 16K cartridge).
 2. **Atari 5200 Mode:**
    * Set **System → Configure System → Hardware** to **Atari 5200**.
-   * Use **File → Attach Cartridge...**, select `build/missile.bin`, and choose an **8K / 16K 5200 cartridge** mapper if prompted.
+   * Use **File → Attach Cartridge...**, select `build/missile.bin`, and choose an **16K 5200 cartridge** mapper if prompted.
 
 ## Building from Source
 Run the included batch scripts from Windows Command Prompt using **ATasm**:
@@ -30,5 +30,7 @@ Run the included batch scripts from Windows Command Prompt using **ATasm**:
 * **Raw Cartridge Binary (`.bin`):** `atasm -r -f0 -omissile.bin missilec.asm`
 
 ## Credits
+Original "Missile Command +" by Paul Lee 2004
+Fixed source code label and added unlimited missiles by mechanator aka dev_nullish aka argonator(Quakeworld)
 * Original Game: Atari, Inc. (1980 / 1981, Model CXL4012)
 * 2026 Trainer Hack & Assembly Modifications: `dev_nullish`
