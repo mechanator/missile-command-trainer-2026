@@ -8,6 +8,16 @@ A 2026 trainer release of Atari's classic **Missile Command (CXL4012)** for **At
 * **Unlimited Missiles:** Fire unlimited anti-ballistic missiles (ABMs) as long as at least **1 of your 3 missile bases** remains intact.
 * **Dual-Platform Support:** Builds both an Atari 8-bit executable (`missile.com`) and a raw Atari 5200 / cartridge binary (`missile.bin`).
 * Modify build switch in the source code then make a .bin compiled for a 16K ROM image for the Atari 5200.
+
+## Additional keys:
+- press 0 to 9 for starting level
+- press S for "smart mode"
+- press J to control left base
+- press K to control middle base
+- press L to control right base
+- press CONTROL-T to play in track-ball mode
+- press SPACE BAR to pause game.
+
 ## Repository Contents
 * `src/` — 6502 assembly source code (`missilec.asm`)
 * `build/` — Pre-assembled `missile.bin` (and `missile.com` when built)
